@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>小店 AI 店长 · 解决方案说明</title>
+<style>
+  @page { size: A4; margin: 13mm 13mm 14mm 13mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    color: #1f2733; font-size: 9.9pt; line-height: 1.5; margin: 0;
+  }
+  .wrap { max-width: 190mm; margin: 0 auto; }
+  h1, h2, h3, h4 { color: #12325c; line-height: 1.35; }
+  h1 { font-size: 21pt; margin: 0 0 6px; }
+  h2 { font-size: 13.5pt; margin: 15px 0 6px; padding-left: 9px; border-left: 4px solid #1f5aa6; }
+  h3 { font-size: 11pt; margin: 10px 0 4px; }
+  p { margin: 5px 0; }
+  ul, ol { margin: 5px 0 5px 18px; padding: 0; }
+  li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; page-break-inside: avoid; }
+  th, td { border: 1px solid #cfd8e3; padding: 4px 5px; vertical-align: top; text-align: left; }
+  th { background: #eef3f9; color: #12325c; font-weight: 600; }
+  tr:nth-child(even) td { background: #fafcfe; }
+  .cover { text-align: center; padding-top: 26mm; page-break-after: always; }
+  .cover .badge { display: inline-block; border: 1px solid #1f5aa6; color: #1f5aa6; border-radius: 20px; padding: 4px 16px; font-size: 9.5pt; letter-spacing: 1px; }
+  .cover h1 { font-size: 34pt; margin: 16px 0 6px; letter-spacing: 2px; }
+  .cover .sub { font-size: 13pt; color: #33506f; margin-bottom: 26px; }
+  .cover .meta { display: inline-block; text-align: left; font-size: 10.5pt; line-height: 2; color: #2b3b4e; border-top: 1px solid #dbe3ec; border-bottom: 1px solid #dbe3ec; padding: 12px 26px; margin-top: 18px; }
+  .cover .note { margin-top: 30px; font-size: 9pt; color: #6b7c90; }
+  .lead { background: #f4f8fd; border: 1px solid #d7e3f2; border-radius: 6px; padding: 10px 14px; margin: 10px 0; }
+  .lead strong { color: #12325c; }
+  .kpi { display: flex; gap: 8px; margin: 10px 0; }
+  .kpi div { flex: 1; border: 1px solid #d7e3f2; border-radius: 6px; padding: 9px; text-align: center; background: #f8fbff; }
+  .kpi b { display: block; font-size: 15pt; color: #1f5aa6; }
+  .kpi span { font-size: 8.8pt; color: #5b6c80; }
+  .flow { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+  .flow div { flex: 1 1 30%; border: 1px solid #cfd8e3; border-radius: 6px; padding: 7px 9px; font-size: 9.2pt; background: #fbfcfe; }
+  .flow div b { color: #12325c; }
+  .tag { display: inline-block; background: #e8f0fb; color: #1f5aa6; border-radius: 10px; padding: 1px 8px; font-size: 8.8pt; margin-right: 4px; }
+  .shot { border: 1px dashed #b9c7d8; background: #fbfcfe; color: #8a97a8; text-align: center; padding: 26px 10px; border-radius: 6px; font-size: 9pt; margin: 8px 0; }
+  .note-small { font-size: 8.8pt; color: #6b7c90; }
+  .page-break { page-break-before: always; }
+  .two-col { display: flex; gap: 12px; }
+  .two-col > div { flex: 1; }
+  .footer-note { margin-top: 16px; border-top: 1px solid #e2e8f0; padding-top: 6px; font-size: 8.5pt; color: #7c8b9d; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ============ 封面 ============ -->
+<section class="cover">
+  <h1>小店 AI 店长</h1>
+  <div class="sub">内控思路为骨架 · 法规监管为标尺 · 零售实操为内核<br>面向社区小店的经营风险智能诊断智能体</div>
+  <div class="meta">
+    <div><b>作品名称：</b>小店 AI 店长</div>
+    <div><b>技术方向：</b>软件与 AI 智能体</div>
+    <div><b>依托平台：</b>初芯智能体平台</div>
+    <div><b>适配场景：</b>经营风险智能诊断（主）／门店智能陈列巡检（次）</div>
+    <div><b>作者：</b>袁文同</div>
+    <div><b>专业资质：</b>国际注册内部审计师（CIA）</div>
+    <div><b>联系方式：</b>15101139007 ｜ 356830175@qq.com</div>
+    <div><b>提交日期：</b>2026 年 11 月</div>
+  </div>
+  </section>
+
+<!-- ============ 1 摘要 ============ -->
+<h2>一、摘要</h2>
+<div class="lead">
+  <strong>一句话：</strong>把「会经营的那个人」做成 AI——社区小店用一部手机、说几句话，就能完成巡店、算账、卖货，每周拿到一份可交付、可追责、可复查的经营风险诊断报告。
+</div>
+<p><strong>针对谁：</strong>直接使用者是社区小店（夫妻店）店主与店长；买单方与渠道是区域连锁品牌总部、供应链企业（如同福集团等）；生态侧是初芯平台。</p>
+<p><strong>解决什么问题：</strong>小店「不会看（不知道店里哪里有问题）、不会算（不知道进什么进多少）、不会卖（不会做活动）」；总部「人工巡店贵、加盟店执行走样、看不见真实风险」。</p>
+<p><strong>核心做法：</strong>把内控审计的「目标—风险—控制点—证据—缺陷—整改—复查」七步链移植到门店场景，用法规与监管标准做红线标尺，用零售实操做检查项与整改动作，形成可复现的诊断口径。</p>
+<div class="kpi">
+  <div><b>1 个入口</b><span>对话式 AI 店长</span></div>
+  <div><b>3 个动作</b><span>巡店 · 算账 · 卖货</span></div>
+  <div><b>1 份报告</b><span>九节诊断报告</span></div>
+  <div><b>0 硬件</b><span>手机即可</span></div>
+</div>
+
+<!-- ============ 2 背景 ============ -->
+<h2>二、背景与问题</h2>
+<h3>2.1 小店的真实困境</h3>
+<table>
+  <tr><th style="width:22%">层级</th><th style="width:38%">典型表现</th><th>后果</th></tr>
+  <tr><td>店主 / 店长</td><td>不会看：不知道货架、效期、价签哪里有问题；不会算：凭感觉订货；不会卖：活动靠拍脑袋</td><td>缺货与积压并存、损耗高、复购低</td></tr>
+  <tr><td>连锁 / 加盟总部</td><td>人工巡店成本高、频次低；标准层层衰减；加盟店执行走样看不见</td><td>管控失灵、品牌风险、培训与督导成本上升</td></tr>
+  <tr><td>供应链企业</td><td>想赋能海量小店，但缺少低成本、可复制的服务抓手</td><td>只能卖货，难以形成服务粘性</td></tr>
+</table>
+
+<h3>2.2 现有方案为什么不够</h3>
+<table>
+  <tr><th style="width:26%">方案类型</th><th>强在哪</th><th>缺什么</th></tr>
+  <tr><td>合规检查表</td><td>有依据、可追责</td><td>只查「违不违法」，不解决经营问题</td></tr>
+  <tr><td>经营咨询 / 督导</td><td>有方法、能提效</td><td>依赖个人经验，结论不可复现、不可规模化</td></tr>
+  <tr><td>AI 看图 / 通用问答</td><td>快、省人</td><td>只描述现象，不判定、不分级、不闭环</td></tr>
+</table>
+<p><strong>缺口很清楚：市面上缺的不是「能聊天的 AI」，而是「有依据、可复现、能闭环」的门店诊断能力。</strong>这正是内控方法论擅长的事。</p>
+
+<!-- ============ 3 内控 ============ -->
+<div class="page-break"></div>
+<h2>三、核心理念：内控为骨架、法规为标尺、零售为内核</h2>
+<p>本作品与「通用 AI 助手 + 零售知识」的根本区别在于：<strong>诊断的骨架来自内控审计，而不是来自提示词技巧。</strong>内控解决「查什么、怎么判、怎么改、怎么验」，法规解决「什么算红线」，零售实操解决「具体动作」。</p>
+
+<h3>3.1 内控七步诊断链（本作品的方法论主干）</h3>
+<div class="flow">
+  <div><b>① 目标</b><br>合规经营 / 食品安全 / 资产安全 / 经营效率</div>
+  <div><b>② 风险</b><br>食安、资金、资产、合规、经营效率五类风险</div>
+  <div><b>③ 控制点</b><br>8 维 40 项检查项 + 业态追加项</div>
+  <div><b>④ 证据</b><br>照片、单据、数据、记录；无证据不下结论</div>
+  <div><b>⑤ 缺陷</b><br>五档判定 → 扣分 → P0/P1/P2 分级</div>
+  <div><b>⑥ 整改</b><br>动作 + 标准 + 责任人 + 期限 + 验收</div>
+  <div><b>⑦ 复查</b><br>30 天复查清单，闭环进入下一轮</div>
+</div>
+<p class="note-small">七步链的每一步都对应报告的一个章节，使报告不是「问题清单」，而是「可交付、可追责、可复核」的诊断结论。</p>
+
+<h3>3.2 内控五要素 → 门店场景映射</h3>
+<table>
+  <tr><th style="width:18%">内控要素</th><th style="width:34%">门店里的表现</th><th>对应检查维度</th></tr>
+  <tr><td>控制环境</td><td>证照、授权、店长责任、总部制度</td><td>合规与证照、服务与人员</td></tr>
+  <tr><td>风险评估</td><td>是否知道自己的高风险点</td><td>八维诊断本身即风险评估</td></tr>
+  <tr><td>控制活动</td><td>效期、冷链、盘点、交接班、变价审核</td><td>食品安全、库存、安防、财务</td></tr>
+  <tr><td>信息与沟通</td><td>台账、报单、客诉记录、总部通报</td><td>效期台账、投诉闭环、盘点记录</td></tr>
+  <tr><td>内部监督</td><td>巡店、复查、双人复核</td><td>复查清单与整改跟踪</td></tr>
+</table>
+
+<h3>3.3 内控关键机制在系统里的落地</h3>
+<table>
+  <tr><th style="width:22%">内控机制</th><th style="width:40%">门店场景</th><th>系统怎么体现</th></tr>
+  <tr><td>不相容职务分离</td><td>收货与记账、盘点与保管、变价与审核不得同一人</td><td>检查项中单列「一人全包」缺陷并提示分权</td></tr>
+  <tr><td>授权审批</td><td>报损、折扣、变价、退货需审批</td><td>无审批的报损/折扣直接判严重不符</td></tr>
+  <tr><td>凭证与记录</td><td>效期台账、温度记录、盘点表、交接班表</td><td>记录缺失/事后补记判严重不符</td></tr>
+  <tr><td>实物控制</td><td>过期隔离区、上锁、监控覆盖</td><td>无隔离区、混放分级判定</td></tr>
+  <tr><td>独立复核</td><td>双人签字、总部抽查</td><td>复查清单要求「可检查的通过标准」</td></tr>
+</table>
+
+<h3>3.4 为什么内控能让诊断「可复制」</h3>
+<ul>
+  <li><strong>有依据</strong>：红线来自《食品安全法》《消防法》《计量法》等法定要求，判断可追溯；</li>
+  <li><strong>可复现</strong>：五档判定 + 固定扣分 + 封顶规则，任何人可按附录口径手工复算；</li>
+  <li><strong>可追责</strong>：每条缺陷必须对应检查项、证据、标准要求与期限；</li>
+  <li><strong>可复制</strong>：换一个品牌只需替换客户标准层（陈列图、商品库、区域基准），方法论与检查框架不动。</li>
+</ul>
+
+<h3>3.5 审计背景如何变成产品能力</h3>
+<p>本作品不是「懂 AI 的人做零售」，而是<strong>「做内控审计的人，把自己的方法论做成 AI」</strong>。作者为国际注册内部审计师（CIA），这套背景直接决定了产品的三个关键设计：</p>
+<table>
+  <tr><th style="width:26%">审计训练</th><th>在产品里的体现</th></tr>
+  <tr><td>风险导向审计</td><td>先识别风险再设计检查，不做「无重点的全面体检」；门店五类风险（食安/资金/资产/合规/效率）对应八维检查</td></tr>
+  <tr><td>控制测试与证据规则</td><td>每条结论必须有充分适当证据；无证据判「待补充」，红线事实不可用「轻微不符」降级</td></tr>
+  <tr><td>缺陷分级</td><td>重大/重要/一般缺陷的分级逻辑，映射为 P0/P1/P2 与 24 小时/7 天/30 天期限</td></tr>
+  <tr><td>整改跟踪与复查</td><td>整改必须落到责任人、期限、验收方式，并进入 30 天复查清单，形成闭环</td></tr>
+</table>
+<p>再叠加 12 年创业与社区零售实操（服务 800+ 商户、搭建 100+ 自提点），知道小店<strong>没有系统、没有专职人员、没有时间</strong>，所以产品坚持零硬件、零培训、对话式使用。审计方法论保证「判得准、可追责」，零售经验保证「用得起、改得动」。</p>
+
+<!-- ============ 4 功能 ============ -->
+<div class="page-break"></div>
+<h2>四、功能描述</h2>
+<p>产品形态是一个对话式智能体：<strong>1 个入口 + 3 个动作 + 1 份报告</strong>。店主不需要培训，打开就能用。</p>
+
+<h3>4.1 三个动作</h3>
+<table>
+  <tr><th style="width:16%">动作</th><th style="width:30%">输入</th><th>输出</th></tr>
+  <tr><td><b>AI 巡店</b></td><td>货架、价签、冷柜、后仓照片，或口述问题</td><td>缺货空置、价签不符、陈列错位、临期/过期、卫生安全等问题清单，附证据与等级</td></tr>
+  <tr><td><b>AI 算账</b></td><td>一周销量、库存（表格或口述）</td><td>补货建议、滞销 TOP、周转与缺货分析、选品与结构建议</td></tr>
+  <tr><td><b>AI 卖货</b></td><td>临期清单、活动目标</td><td>临期促销方案、社群话术、活动方案、整改后营销建议</td></tr>
+</table>
+
+<h3>4.2 交付物：九节诊断报告</h3>
+<table>
+  <tr><th style="width:8%">节</th><th style="width:30%">内容</th><th>作用</th></tr>
+  <tr><td>一</td><td>门店档案</td><td>固定诊断对象与口径</td></tr>
+  <tr><td>二</td><td>诊断结论（总分、灯、缺陷分布）</td><td>一眼看清严重程度</td></tr>
+  <tr><td>三</td><td>高风险项（≤3 条）</td><td>抓主要矛盾</td></tr>
+  <tr><td>四</td><td>八维评分（含扣分明细）</td><td>可复算，不接受「感觉分」</td></tr>
+  <tr><td>五</td><td>缺陷明细表（7 列）</td><td>证据 + 标准 + 等级 + 整改 + 期限</td></tr>
+  <tr><td>六</td><td>经营数据简析</td><td>与业态基准对比</td></tr>
+  <tr><td>七</td><td>整改清单（责任人/期限/验收）</td><td>可执行</td></tr>
+  <tr><td>八</td><td>复查清单（30 天）</td><td>闭环</td></tr>
+  <tr><td>九</td><td>未覆盖 / 待补充证据</td><td>不编造、诚实标注</td></tr>
+</table>
+
+<h3>4.3 判定五档与红线一票否决</h3>
+<div class="two-col">
+  <div>
+    <table>
+      <tr><th>判定</th><th>扣分</th><th>等级</th></tr>
+      <tr><td>符合</td><td>0</td><td>—</td></tr>
+      <tr><td>轻微不符</td><td>−10</td><td>P2</td></tr>
+      <tr><td>严重不符</td><td>−25</td><td>P1</td></tr>
+      <tr><td>待补充</td><td>不计分</td><td>证据缺口</td></tr>
+      <tr><td>不适用</td><td>不计分</td><td>须写理由</td></tr>
+    </table>
+  </div>
+  <div>
+    <table>
+      <tr><th>红线类型</th><th>示例</th></tr>
+      <tr><td>法规类（6 条）</td><td>过期/变质/三无食品、无证经营、无证售烟、冷链超标在售、消防通道堵塞、电子秤未检定</td></tr>
+      <tr><td>内控自定类（2 条）</td><td>资金挪用/账外资金/账实严重不符；交叉污染已致商品受污</td></tr>
+    </table>
+    <p class="note-small">命中任一红线 → 一票否决、直接红灯。红线分层标注「法规类 / 内控自定类」，不把内控偏好写成法定义务。</p>
+  </div>
+</div>
+
+<div style="text-align:center;margin:8px 0"><img src="img/chat_opening.png" style="width:86%;border:1px solid #d7e3f2;border-radius:6px"><div class="note-small" style="margin-top:4px">图 1：开场白与三个预设问题（初芯 WebApp 实机）</div></div>
+<div style="text-align:center;margin:8px 0"><img src="img/builder.png" style="width:100%;border:1px solid #d7e3f2;border-radius:6px"><div class="note-small" style="margin-top:4px">图 2：智能体编排与诊断报告/整改清单实时预览（初芯平台）</div></div>
+<!-- ============ 5 技术路径 ============ -->
+<div class="page-break"></div>
+<h2>五、技术路径</h2>
+<h3>5.1 总体架构</h3>
+<table>
+  <tr><th style="width:20%">层</th><th style="width:36%">组件</th><th>作用</th></tr>
+  <tr><td>交互层</td><td>初芯智能体（WebApp / API / MCP）</td><td>对话入口、MCP 协议集成、可嵌入网页</td></tr>
+  <tr><td>决策层</td><td>提示词工程（角色、流程、红线、五档评分、自检）</td><td>保证流程固定、判定一致、报告结构不漂移</td></tr>
+  <tr><td>知识层</td><td>四层知识库：L1 法规红线 / L2 方法论 / L3 执行层 / L4 客户定制</td><td>提供判定依据、检查项、整改动作、案例</td></tr>
+  <tr><td>感知层</td><td>视觉多模态（货架/价签/效期照片识别）</td><td>零硬件实现「拍照巡店」</td></tr>
+  <tr><td>输出层</td><td>九节报告 + 引用标注</td><td>每条结论可追溯，证据可复核</td></tr>
+</table>
+
+<h3>5.2 知识库四层结构（内控标准化的载体）</h3>
+<table>
+  <tr><th style="width:14%">层级</th><th style="width:26%">内容</th><th style="width:18%">标准级别</th><th>作用</th></tr>
+  <tr><td>L1 法规红线</td><td>食品安全法、消防法、计量法、明码标价等要点与红线清单</td><td>A 法定 / B 监管</td><td>红线判定唯一依据</td></tr>
+  <tr><td>L2 方法论</td><td>内控七步链、五要素映射、关键机制、零售经营方法</td><td>D 方法论</td><td>报告骨架与改善逻辑</td></tr>
+  <tr><td>L3 执行层</td><td>8 维 40 项检查项、33 条整改模板、九节报告模板、三业态差异、20 个案例</td><td>A/B 翻译 + F 自写</td><td>可判定、可整改、可复查</td></tr>
+  <tr><td>L4 客户定制</td><td>陈列图、要货标准、商品库、区域基准</td><td>E 客户标准</td><td>换品牌整层替换，3 天上线</td></tr>
+</table>
+<p class="note-small">知识库每条内容标注来源级别（A–F），区分「法定要求」「监管口径」「行业方法」「自定标准」，避免把内控偏好包装成法规义务。</p>
+
+<h3>5.3 保证「可复现」的四个设计</h3>
+<table>
+  <tr><th style="width:22%">机制</th><th>做法</th></tr>
+  <tr><td>证据链</td><td>每条结论必须对应「检查项 + 证据 + 标准要求」，无证据判「待补充」</td></tr>
+  <tr><td>确定性评分</td><td>五档判定对应固定扣分；维度分 = 100 − 扣分合计，可手工复算</td></tr>
+  <tr><td>覆盖率与封顶</td><td>维度证据覆盖率 <70% 记「不可评级」；严重项过多或维度分过低时总分封顶，防止「平均分稀释风险」</td></tr>
+  <tr><td>输出自检</td><td>输出前核对：红线是否命中、数据是否用全、条数是否一致、表格列数是否正确</td></tr>
+</table>
+
+<h3>5.4 零硬件、零系统对接的降级方案</h3>
+<table>
+  <tr><th style="width:34%">理想态</th><th>首版可直接用的降级方案</th></tr>
+  <tr><td>门店 POS / 进销存 API 直连</td><td>导出 Excel 上传，或店主口述</td></tr>
+  <tr><td>摄像头自动巡检</td><td>店主手机拍照</td></tr>
+  <tr><td>商品主数据自动同步</td><td>上传客户商品清单表格</td></tr>
+</table>
+<p><strong>这是作品能被百万小店用起来的前提：</strong>不装设备、不接系统、不培训。</p>
+
+<!-- ============ 6 场景 ============ -->
+<div class="page-break"></div>
+<h2>六、适配场景</h2>
+<h3>6.1 主场景：经营风险智能诊断</h3>
+<p>对应征集场景「接入门店进销存、客户画像、经营财务数据，实现 AI 巡店、运营数据分析、经营风险智能预警、交互式咨询答疑，输出诊断报告与经营改善建议，推动加盟门店标准化管控，降低人工巡店成本」。</p>
+<p><strong>本作品的对应能力：</strong>AI 巡店（照片/口述）→ 八维判定 → 红线检查 → 九节报告 → 整改与复查闭环；支持督导追问与门店答疑。</p>
+
+<h3>6.2 次场景：门店智能陈列巡检</h3>
+<p>对应征集场景「识别陈列错位、价签错误、缺货空置，实时推送整改提醒」。</p>
+<p><strong>本作品的实现方式：</strong>不依赖摄像头与巡检机器人，由店长手机拍照上传，视觉模型识别位置与现象，输出整改清单——<strong>零硬件版陈列巡检</strong>，成本与落地门槛显著低于硬件方案。</p>
+
+<h3>6.3 扩展路线（不列入已实现功能）</h3>
+<table>
+  <tr><th style="width:30%">扩展方向</th><th>触发条件</th></tr>
+  <tr><td>智能选品与动态定价</td><td>接入客户商品库与交易数据后</td></tr>
+  <tr><td>补货建议与仓配协同</td><td>接入进销存/仓配数据后</td></tr>
+  <tr><td>营销素材生成（海报/文案）</td><td>接入图片生成能力后</td></tr>
+  <tr><td>多业态扩展（烘焙、水果、烟酒、前置仓）</td><td>按客户需求扩展知识库业态包</td></tr>
+</table>
+
+<!-- ============ 7 成效 ============ -->
+<h2>七、应用成效（试点目标口径）</h2>
+<div class="lead">
+  <strong>口径说明：</strong>下列为「1 个品牌、10 家社区小店、4 周」试点的<strong>目标值</strong>，非已完成的实测数据；试点首周先测基线，之后以真实前后对比替换。
+</div>
+<table>
+  <tr><th style="width:26%">指标</th><th style="width:24%">现状（人工）</th><th style="width:20%">目标值</th><th>测量方式</th></tr>
+  <tr><td>单店巡店耗时</td><td>30–40 分钟/次</td><td>≤5 分钟</td><td>店主操作计时</td></tr>
+  <tr><td>巡店频次</td><td>每月 1 次或没有</td><td>每周 1 次</td><td>报告生成记录</td></tr>
+  <tr><td>诊断报告产出</td><td>0</td><td>每周每店 1 份</td><td>报告数量</td></tr>
+  <tr><td>缺货率</td><td>基线待测</td><td>下降 20%</td><td>门店盘点数据</td></tr>
+  <tr><td>生鲜/鲜食损耗率</td><td>基线待测</td><td>下降 15%</td><td>报损记录</td></tr>
+  <tr><td>店主每周使用时长</td><td>—</td><td>≤15 分钟</td><td>平台记录</td></tr>
+</table>
+<p><strong>总部侧价值：</strong>巡店人力从「跑店」转为「看报告 + 抽查」；整改从「口头要求」变为「有期限、有验收、可复查」；标准执行情况可量化。</p>
+<p class="note-small">本作品不承诺「降低多少投诉」「提升多少销售」这类无法归因的指标，只对可直接测量的过程指标负责。</p>
+
+<!-- ============ 8 落地 ============ -->
+<h2>八、落地路径与分工</h2>
+<h3>8.1 三方分工</h3>
+<table>
+  <tr><th style="width:22%">角色</th><th>出什么</th></tr>
+  <tr><td>供应链企业（如同福集团等）</td><td>商品库与货源、仓配、门店网络、运营标准——「风险先扛、先探路」的产业基础</td></tr>
+  <tr><td>初芯智能体平台</td><td>大模型、知识库、智能体运行与发布能力（WebApp / API / MCP）</td></tr>
+  <tr><td>本作品</td><td>内控诊断方法论、检查项与整改知识库、报告体系、智能体实现</td></tr>
+</table>
+
+<h3>8.2 三步走</h3>
+<table>
+  <tr><th style="width:16%">阶段</th><th style="width:22%">时间</th><th>目标</th></tr>
+  <tr><td>试点</td><td>第 1 个月</td><td>10 家店跑通「拍照/口述 → 报告 → 整改 → 复查」闭环，测出基线</td></tr>
+  <tr><td>复制</td><td>第 3 个月</td><td>1 个区域 100 店；接入客户标准层（L4），形成可复制的「标准包」</td></tr>
+  <tr><td>规模化</td><td>第 12 个月</td><td>按品牌复制标准包，知识库即标准，实现万店级服务能力</td></tr>
+</table>
+
+<h3>8.3 商业模式</h3>
+<ul>
+  <li><strong>小店</strong>：低门槛使用（基础功能免费 / 低价订阅），不增加经营负担；</li>
+  <li><strong>供应链企业</strong>：通过供货与复购获益，诊断服务成为门店服务抓手；</li>
+  <li><strong>平台</strong>：按调用量计费；</li>
+  <li><strong>本作品</strong>：诊断服务订阅 + 客户标准接入服务。</li>
+</ul>
+
+<!-- ============ 9 创新 ============ -->
+<h2>九、创新点与差异化</h2>
+<table>
+  <tr><th style="width:24%">创新点</th><th>说明</th></tr>
+  <tr><td>内控方法论移植</td><td>把审计的七步链、五要素、关键控制机制移植到门店诊断，报告是「审计结论」而非「聊天回复」</td></tr>
+  <tr><td>法规红线 + 内控分级</td><td>法规类红线与内控自定红线分栏，既守住法定底线，又不把内控偏好写成法定义务</td></tr>
+  <tr><td>可复现的评分体系</td><td>五档判定、固定扣分、覆盖率与封顶规则，任何人都能手工复算，杜绝「感觉分」</td></tr>
+  <tr><td>零硬件、零学习成本</td><td>一部手机、说几句话；不装摄像头、不接系统、不培训，这是小店真正用得起来的前提</td></tr>
+  <tr><td>知识库即标准</td><td>换品牌只换客户标准层，3 天上线，天然可复制推广</td></tr>
+</table>
+
+<!-- ============ 10 边界 ============ -->
+<h2>十、边界、合规与风险控制</h2>
+<ul>
+  <li><strong>AI 辅助，不替代决策</strong>：诊断给出问题与建议，改不改、怎么改由店主决定，报告页脚固定标注「AI 辅助诊断，需人工复核」。</li>
+  <li><strong>不做硬件、不接监控</strong>：避免重资产与隐私风险，数据来自拍照、口述与导出表格。</li>
+  <li><strong>数据最小化</strong>：只收集诊断必需信息；照片仅用于本次诊断，不留存超出必要期限。</li>
+  <li><strong>不美化、不粉饰</strong>：拿不准标「待人工复核」，缺数据标「待补充」，不编造证据与条款。</li>
+  <li><strong>法规时效声明</strong>：法规引用以现行有效文本为准，交付客户前复核；无法核实条号的内容只引用法规名称。</li>
+</ul>
+
+<!-- ============ 11 团队 ============ -->
+<h2>十一、团队与当前进度</h2>
+<table>
+  <tr><th style="width:22%">能力</th><th>说明</th></tr>
+  <tr><td>内控与审计</td><td>国际注册内部审计师（CIA）持证，具备内控体系设计与专项检查经验</td></tr>
+  <tr><td>零售与本地生活</td><td>12 年连续创业与 VC 经历，社区团购/门店运营实操，服务过 800+ 商户、搭建 100+ 自提点</td></tr>
+  <tr><td>AI Agent 工程</td><td>智能体开发与知识库工程实操，具备提示词、知识库、评分规则设计的落地经验</td></tr>
+</table>
+<table>
+  <tr><th style="width:22%">进度</th><th>状态</th></tr>
+  <tr><td>知识库 v1.1</td><td>已完成：L1–L4 + 附录（判定口径、来源与审查记录），经三轮独立审查与两轮复核</td></tr>
+  <tr><td>智能体</td><td>已在初芯平台搭建，完成提示词、知识库、引用标注配置</td></tr>
+  <tr><td>下一步</td><td>知识库检索优化（分片上传）、演示链接公开访问、试点数据回收</td></tr>
+</table>
+
+<!-- ============ 12 附录 ============ -->
+<h2>十二、附录：判定与评分口径速查</h2>
+<h3>12.1 评分规则</h3>
+<table>
+  <tr><th style="width:28%">项</th><th>规则</th></tr>
+  <tr><td>单检查点</td><td>符合 0；轻微不符 −10；严重不符 −25；待补充与不适用不计分</td></tr>
+  <tr><td>维度分</td><td>max(0, 100 − 该维度扣分合计)，仅对已判项计分</td></tr>
+  <tr><td>证据覆盖率</td><td>已判项 ÷ 适用项；&lt;70% 记「不可评级」，不参与总分</td></tr>
+  <tr><td>总分</td><td>已评级维度的算术平均，保留 1 位小数</td></tr>
+  <tr><td>封顶</td><td>命中 P0 → 红灯；≥3 维不可评级 → 不出总分；严重项≥4 → 最高 79；任一维 &lt;60 → 最高 74</td></tr>
+  <tr><td>维度灯</td><td>≥85 绿；70–84 黄；&lt;70 红；不可评级记「—」</td></tr>
+</table>
+
+<h3>12.2 业态基准值（摘要）</h3>
+<table>
+  <tr><th>指标</th><th>便利店</th><th>社区生鲜</th><th>加盟零食</th></tr>
+  <tr><td>库存周转</td><td>≤15 天</td><td>≤5 天</td><td>≤30 天</td></tr>
+  <tr><td>缺货率</td><td>≤3%</td><td>≤5%</td><td>≤5%</td></tr>
+  <tr><td>损耗率</td><td>鲜食 ≤5%，其他 ≤3%</td><td>生鲜 ≤8%</td><td>≤2%</td></tr>
+</table>
+
+<h3>12.3 体验方式</h3>
+<p>初芯智能体 WebApp；提交前生成公开访问链接（无需登录），通过浏览器或嵌入网页体验完整诊断流程。</p>
+<div class="note-small">演示链接：<a href="https://agent.people.cn/chat/KQKBcNJLQrevl6b9">https://agent.people.cn/chat/KQKBcNJLQrevl6b9</a></div>
+
+</div>
+</body>
+</html>
