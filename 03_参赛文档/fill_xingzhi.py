@@ -57,7 +57,7 @@ t0 = doc.tables[0]
 set_cell(t0.cell(0, 1), "小店 AI 店长")
 set_cell(t0.cell(1, 1), "生态协同（专项赛）")
 set_cell(t0.cell(2, 1), "一人公司（OPC）AI 创新创业")
-set_cell(t0.cell(3, 1), "袁文同（个人参赛）")
+set_cell(t0.cell(3, 1), "个人参赛")
 set_cell(t0.cell(4, 1), "2026 年 11 月 05 日")
 
 # ---------- 2. 核心技术勾选（表 1） ----------
@@ -409,7 +409,7 @@ insert_after(h, [
 # ---------- 6. 保存 ----------
 cp = doc.core_properties
 cp.title = "小店 AI 店长 · 兴智杯项目申报"
-cp.author = "袁文同"
+cp.author = "nic-yuan"
 cp.subject = "第三届兴智杯全国人工智能创新应用大赛 解决方案赛"
 doc.save(OUT)
 print("SAVED", OUT)

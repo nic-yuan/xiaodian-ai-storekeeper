@@ -157,7 +157,7 @@
 | MCP 端点 | https://agent.people.cn/mcp/server/jK6TFbhECTikM1cN/mcp（工具名：门店经营诊断助手，入参 `query`） |
 | 后端 API | https://agent.people.cn/v1 |
 | 比赛咨询邮箱 | rmwhbpd@126.com |
-| 作者 | 袁文同 ｜ 15101139007 ｜ 356830175@qq.com |
+| 作者 | nic-yuan |
 
 ---
 
